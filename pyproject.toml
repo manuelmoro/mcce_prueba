@@ -1,0 +1,14 @@
+[project]
+name = "cyberintel"
+version = "0.1.0"
+description = "Plataforma de ciberinteligencia de referencia"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
